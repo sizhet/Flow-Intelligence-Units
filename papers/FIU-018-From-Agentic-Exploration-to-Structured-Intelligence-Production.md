@@ -252,4 +252,4 @@ These references establish examples of existing interoperability and agent engin
 - Extensions: [EXT-006](../extensions/EXT-006-From-Agent-Marketplaces-to-Intelligence-Production-Ecosystems.md), [EXT-008](../extensions/EXT-008-Governance-of-Recursive-and-Industrialized-Intelligence-Production.md)
 - Research: [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Release note:** v0.1.0 is a specification-first research proposal. The transition modes, adapter example, hypotheses, and comparative experiment are proposed designs. No experiment has been executed for this paper. Relative links anticipate the planned repository structure and require release-time verification.
+**Release note:** v0.1.0 is a specification-first research proposal. The transition modes, adapter example, hypotheses, and comparative experiment are proposed designs. No experiment has been executed for this paper. Relative links anticipate the repository structure and require release-time verification.

@@ -13,7 +13,7 @@ MUST denotes a requirement for conformance to the proposed specification; SHOULD
 
 ![Recursive composition and multi-granularity FIU](../figures/Fig-004-Recursive-Composition-and-Multi-Granularity-FIU.png)
 
-*Figure 004. Recursive organization of intelligence activities across multiple granularities. The figure is a planned repository asset.*
+*Figure 004. Recursive organization of intelligence activities across multiple granularities. The figure is a repository asset.*
 
 ## 2. FIU definition and boundary
 
@@ -244,6 +244,6 @@ Open questions include optimal granularity, learned transition policies, distrib
 - [SPEC-009 — Qualification, Evidence and Residual Interfaces](SPEC-009-Qualification-Evidence-and-Residual-Interfaces.md)
 - [EX-004 — Trajectory Channel Intelligence FIU](../examples/EX-004-Trajectory-Channel-Intelligence-FIU.md)
 
-**v0.1.0 release note:** Initial proposed structural and flow semantics. The YAML and pseudocode are illustrative, and the conformance suite has not been executed. Relative references identify planned repository assets and require release-time verification.
+**v0.1.0 release note:** Initial proposed structural and flow semantics. The YAML and pseudocode are illustrative, and the conformance suite has not been executed. Relative references identify repository assets and require release-time verification.
 
 > Standardize the semantics needed for coordination and qualification; preserve the specialized computation that gives each flow its capability.

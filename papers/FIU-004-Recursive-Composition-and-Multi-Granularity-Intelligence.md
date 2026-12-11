@@ -7,7 +7,7 @@
 
 ![Recursive composition and multi-granularity FIU](../figures/Fig-004-Recursive-Composition-and-Multi-Granularity-FIU.png)
 
-*Figure 4. Proposed recursive organization of node capabilities, transition intelligence, sub-flows and whole-flow capabilities. Composition and generation are distinct relations. The planned figure illustrates an architecture, not an experimentally validated system.*
+*Figure 4. Proposed recursive organization of node capabilities, transition intelligence, sub-flows and whole-flow capabilities. Composition and generation are distinct relations. The figure illustrates an architecture, not an experimentally validated system.*
 
 ## Abstract
 

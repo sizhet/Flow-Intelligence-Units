@@ -319,4 +319,4 @@ The immediate engineering objective is modest: demonstrate correct, cost-effecti
 - [Comparative Efficiency Framework](../research/COMPARATIVE-EFFICIENCY-FRAMEWORK.md)
 - [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md)
 
-*Forward references are planned repository assets. This paper proposes an architecture and experimental program; it does not report completed implementation or empirical validation. A systematic related-work comparison remains a release-stage research task.*
+*Forward references are repository assets. This paper proposes an architecture and experimental program; it does not report completed implementation or empirical validation. A systematic related-work comparison remains a release-stage research task.*

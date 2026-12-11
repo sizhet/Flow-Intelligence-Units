@@ -13,7 +13,7 @@ MUST denotes a requirement for conformance to the proposed profile; SHOULD denot
 
 ![Delta-aware reuse and resource evolution](../figures/Fig-011-Delta-Aware-Reuse-and-Resource-Evolution.png)
 
-*Figure 011. Differential change, dependency-aware reuse, and qualified resource evolution. The figure is a planned repository asset.*
+*Figure 011. Differential change, dependency-aware reuse, and qualified resource evolution. The figure is a repository asset.*
 
 ## 2. Scope and fundamental distinctions
 
@@ -262,4 +262,4 @@ Related texts:
 - [EX-008 — Delta-Aware Recomputation and Resource Promotion](../examples/EX-008-Delta-Aware-Recomputation-and-Resource-Promotion.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Release note: v0.1.0 is a specification-first research baseline. YAML, pseudocode, examples, and tests require implementation and validation. Relative links refer to the planned repository structure.*
+*Release note: v0.1.0 is a specification-first research baseline. YAML, pseudocode, examples, and tests require implementation and validation. Relative links refer to the repository structure.*

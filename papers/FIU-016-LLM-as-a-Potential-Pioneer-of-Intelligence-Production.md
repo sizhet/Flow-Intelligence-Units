@@ -222,4 +222,4 @@ The goal is not to replace LLMs with explicit structures, nor to claim that expl
 - Extension: [EXT-005 — Bidirectional Distillation between LLM and FIU](../extensions/EXT-005-Bidirectional-Distillation-between-LLM-and-FIU.md)
 - Research: [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Release note:** This v0.1.0 paper is a specification-first research proposal. Figures and linked companion assets follow the planned repository structure. No empirical result, internal-model discovery or completed literature review is claimed.
+**Release note:** This v0.1.0 paper is a specification-first research proposal. Figures and linked companion assets follow the repository structure. No empirical result, internal-model discovery or completed literature review is claimed.

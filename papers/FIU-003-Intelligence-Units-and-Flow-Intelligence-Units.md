@@ -7,7 +7,7 @@
 
 ![IU, FIU, CCC, BU, and Agent relationships](../figures/Fig-003-IU-FIU-CCC-BU-and-Agent-Relationships.png)
 
-*Figure 3. Proposed functional distinctions and recursive organizational relationships. The figure is a planned companion asset, not evidence of an implemented architecture.*
+*Figure 3. Proposed functional distinctions and recursive organizational relationships. The figure is a companion asset, not evidence of an implemented architecture.*
 
 ## Abstract
 
@@ -292,7 +292,7 @@ The initial implementation should use lightweight metadata and adapters around e
 
 Record failures as well as successes. Report setup, execution, evaluation, integration and maintenance costs separately before aggregating them. Use common cost units or report a vector of costs when conversion is not defensible. Avoid attributing gains to IU/FIU when they arise solely from stronger models, additional tools or larger budgets.
 
-These experiments principally address H01 and H02 and provide foundations for H03–H10 in the planned [hypothesis registry](../research/TESTABLE-HYPOTHESES.md).
+These experiments principally address H01 and H02 and provide foundations for H03–H10 in [hypothesis registry](../research/TESTABLE-HYPOTHESES.md).
 
 ## 19. Boundaries and open research questions
 
@@ -302,7 +302,7 @@ Other questions include how to represent continuous flows, how to handle partial
 
 Recursive generation must have explicit budgets, authority boundaries and termination conditions. A capability must not acquire permissions merely because its generator possesses them. Higher production throughput is not beneficial if verification and governance cannot keep pace.
 
-No claim is made that IU/FIU is the only path to growing intelligence or ASI. A systematic comparison with existing component models, service-oriented architectures, workflow systems, behavior trees, hierarchical planning, program synthesis and agent interoperability approaches is planned in [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md). Naming priority and novelty have not been established by a literature review.
+No claim is made that IU/FIU is the only path to growing intelligence or ASI. A systematic comparison with existing component models, service-oriented architectures, workflow systems, behavior trees, hierarchical planning, program synthesis and agent interoperability approaches is in [BASELINES-AND-RELATED-WORK](../research/BASELINES-AND-RELATED-WORK.md). Naming priority and novelty have not been established by a literature review.
 
 ## 20. Conclusion
 

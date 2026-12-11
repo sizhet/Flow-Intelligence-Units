@@ -35,7 +35,7 @@ Use the following separate review states: proposed, derived-under-assumptions, f
 
 The review inventoried 20 papers, 12 specifications, 12 examples and 8 extensions (52 Markdown files) in the available working directory. The Python blocks of all 20 example and extension documents were rerun in the local Python environment. EX-001 required materializing the corrected function as `stats.py` and its tests as a separate module; EX-002 required concatenating its three sequential blocks. Running their dependent blocks alone produced import/name errors; the assembled tests passed. The remaining 18 documents each contained a standalone Python block that exited successfully.
 
-This is a same-reviewer rerun, not independent replication. The review did not execute all prose algorithms, validate every cross-reference, inspect a complete Git release tree, benchmark production systems, or audit every line of every paper. No real LLM, live agent, financial feed or distributed governance service was used in these reference reruns. SQLite was actually exercised in EXT-004. Figures are planned repository assets and their links require release-time verification.
+This is a same-reviewer rerun, not independent replication. The review did not execute all prose algorithms, validate every cross-reference, inspect a complete Git release tree, benchmark production systems, or audit every line of every paper. No real LLM, live agent, financial feed or distributed governance service was used in these reference reruns. SQLite was actually exercised in EXT-004. Figures are repository assets and their links require release-time verification.
 
 ## 4. Structural and architectural claims
 

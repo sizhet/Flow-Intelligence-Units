@@ -254,4 +254,4 @@ The open ecosystem is the collective counterpart of that system. It preserves in
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Relay invitation](../RELAY-INVITATION.md)
 
-**Release note:** This v0.1.0 paper is a conceptual synthesis and specification-first research proposal. The manifest, protocol, cost example and experiments are illustrative or planned. No empirical validation or exhaustive literature review is claimed. Linked assets are part of the planned repository structure and may not yet exist during drafting.
+**Release note:** This v0.1.0 paper is a conceptual synthesis and specification-first research proposal. The manifest, protocol, cost example and experiments are illustrative or planned. No empirical validation or exhaustive literature review is claimed. Linked assets are part of the repository structure and may not yet exist during drafting.

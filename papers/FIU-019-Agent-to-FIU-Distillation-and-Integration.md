@@ -253,4 +253,4 @@ The proposed lifecycle, contract, and algorithm require implementation and compa
 - [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Release note:** v0.1.0 establishes a specification-first research proposal. Figure and companion-document references follow the planned repository structure. No empirical validation, comprehensive literature review, or production-ready interoperability implementation is claimed.
+**Release note:** v0.1.0 establishes a specification-first research proposal. Figure and companion-document references follow the repository structure. No empirical validation, comprehensive literature review, or production-ready interoperability implementation is claimed.

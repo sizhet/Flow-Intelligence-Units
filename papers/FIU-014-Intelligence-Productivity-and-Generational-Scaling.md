@@ -267,4 +267,4 @@ The central relay question is whether intelligence production can become a measu
 - Extension: [EXT-007 — Intelligence Production Scaling and Potential ASI Pathways](../extensions/EXT-007-Intelligence-Production-Scaling-and-Potential-ASI-Pathways.md)
 - Research: [Comparative Efficiency Framework](../research/COMPARATIVE-EFFICIENCY-FRAMEWORK.md), [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Release note:** This v0.1.0 paper establishes proposed measurement constructs and experimental designs. The figure and companion assets follow the planned repository structure. No benchmark has been executed for this paper, and the illustrative numerical model is not empirical evidence.
+**Release note:** This v0.1.0 paper establishes proposed measurement constructs and experimental designs. The figure and companion assets follow the repository structure. No benchmark has been executed for this paper, and the illustrative numerical model is not empirical evidence.

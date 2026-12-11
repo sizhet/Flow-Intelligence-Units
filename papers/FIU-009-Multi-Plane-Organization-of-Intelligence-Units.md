@@ -312,4 +312,4 @@ Researchers are invited to contribute alternative plane decompositions, lightwei
 
 The proposal connects to the SI research program's [Mountain-Echo Search and Structural Intelligence](https://github.com/sizhet/Mountain-Echo-Search-and-Structural-Intelligence), including its multi-plane organizational direction, [Dynamic Growing Method Learning and Iterative Localization](https://github.com/sizhet/Dynamic-Growing-Method-Learning-and-Iterative-Localization), and [Residual and Directional Intelligence](https://github.com/sizhet/Residual-and-Directional-Intelligence). These connections identify inherited research concepts rather than independent validation of the FIU architecture.
 
-*Release note: Figure 9 and forward references are planned repository assets. The record format, algorithms, examples and experiments are proposed or illustrative; no implementation or empirical advantage is asserted in this paper.*
+*Release note: Figure 9 and forward references are repository assets. The record format, algorithms, examples and experiments are proposed or illustrative; no implementation or empirical advantage is asserted in this paper.*

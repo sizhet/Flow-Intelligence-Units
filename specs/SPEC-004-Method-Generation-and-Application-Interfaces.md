@@ -255,6 +255,6 @@ These tests are proposed acceptance criteria, not executed results. A future imp
 - [EX-002 — Method Learning and Generative Method FIU](../examples/EX-002-Method-Learning-and-Generative-Method-FIU.md)
 - [EX-005 — Mother FIU and Child Method Family](../examples/EX-005-Mother-FIU-and-Child-Method-Family.md)
 
-**Release boundary:** YAML examples are semantic illustrations, not formal machine-readable schemas. Interface field names and lifecycle transitions require integration testing with adjacent specifications. Relative links refer to the planned repository layout and require release-time verification. The proposed architecture does not establish that generational learning is always superior to independent method learning, nor that a language model internally implements these structures.
+**Release boundary:** YAML examples are semantic illustrations, not formal machine-readable schemas. Interface field names and lifecycle transitions require integration testing with adjacent specifications. Relative links refer to the repository layout and require release-time verification. The proposed architecture does not establish that generational learning is always superior to independent method learning, nor that a language model internally implements these structures.
 
 > Separate the capability that produces a method from the capability that applies it; qualify the artifact between them, and return evidence so that both levels can become learning objects.

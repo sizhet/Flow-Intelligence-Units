@@ -272,4 +272,4 @@ Open issues include UTN governance, semantic version compatibility, probabilisti
 - [SPEC-012 — Intelligence Productivity and MVP Evaluation](SPEC-012-Intelligence-Productivity-and-MVP-Evaluation.md)
 - [Repository contents](../CONTENTS.md)
 
-**Release note:** v0.1.0 establishes a proposed minimal identity and capability contract. Examples, predicates and conformance tests are illustrative and have not been executed. Related files and figure references follow the planned repository structure and require release-time link verification. Formal schemas, protocol bindings and comparative validation are future implementation work.
+**Release note:** v0.1.0 establishes a proposed minimal identity and capability contract. Examples, predicates and conformance tests are illustrative and have not been executed. Related files and figure references follow the repository structure and require release-time link verification. Formal schemas, protocol bindings and comparative validation are future implementation work.
