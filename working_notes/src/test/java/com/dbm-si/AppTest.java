@@ -1,4 +1,4 @@
-package com.dbm-si;
+-si;
 
 import junit.framework.Test;
 import junit.framework.TestCase;

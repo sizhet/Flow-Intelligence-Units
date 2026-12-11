@@ -1,4 +1,4 @@
-package com.dbm-si;
+-si;
 
 /**
  * Hello world!
