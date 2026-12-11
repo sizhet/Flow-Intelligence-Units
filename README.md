@@ -307,7 +307,16 @@ See the related-work document for broader conventional research baselines. The l
 
 Consult [CITATION.cff](CITATION.cff) for citation metadata, [CHANGELOG](CHANGELOG.md) for version history, [Release Notes](GitHub-Release-Notes-v0.1.0.md) for release scope, and [LICENSE](LICENSE) for applicable terms. DOI metadata should be taken from the actual archived release; no unassigned DOI is asserted here.
 
-## 20. Closing perspective
+---
+
+## 20. DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
+## 21. Closing perspective
 
 From learning methods to learning method generators; from sharing methods to sharing production capabilities; from assembling intelligence systems to learning how to design them.
 
