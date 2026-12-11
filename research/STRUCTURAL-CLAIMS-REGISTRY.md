@@ -191,6 +191,6 @@ Before release, resolve all SC, CE, EV and H references; check dependency cycles
 - [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md)
 - [Research Boundaries and Governance](RESEARCH-BOUNDARIES-AND-GOVERNANCE.md)
 
-**Release note:** v0.1.0 establishes a proposed structural claims registry. It does not establish empirical truth, independent replication, production readiness or ASI capability. Planned sibling documents and figures require final repository link verification.
+**Release note:** v0.1.0 establishes a proposed structural claims registry. It does not establish empirical truth, independent replication, production readiness or ASI capability. 
 
 > Organize claims so that evidence can change them, counterexamples can delimit them, and future researchers can inherit their history without inheriting unsupported certainty.

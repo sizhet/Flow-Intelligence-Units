@@ -248,4 +248,4 @@ The next research track examines how the diverse Agent ecosystem may contribute 
 - [EXT-008 — Governance of Recursive and Industrialized Intelligence Production](../extensions/EXT-008-Governance-of-Recursive-and-Industrialized-Intelligence-Production.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-**Release note:** v0.1.0 establishes a conceptual architecture and proposed validation program. No benchmark, implemented GIPS, cross-substrate equivalence result, or ASI claim is reported as validated. Relative links refer to the planned FIU repository assets.
+**Release note:** v0.1.0 establishes a conceptual architecture and proposed validation program. No benchmark, implemented GIPS, cross-substrate equivalence result, or ASI claim is reported as validated. Relative links refer to the FIU repository assets.

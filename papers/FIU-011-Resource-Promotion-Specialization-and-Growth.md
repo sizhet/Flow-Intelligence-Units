@@ -312,4 +312,4 @@ The next paper, [FIU-012 — Collective Generational Learning and Comparative Le
 - [Comparative Efficiency Framework](../research/COMPARATIVE-EFFICIENCY-FRAMEWORK.md)
 - [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md)
 
-*Release note: This paper is a specification-first research contribution. The figure and references to later repository assets are planned relative links. The illustrative schema, algorithms, and numerical examples are not validated implementations. A systematic related-work review remains part of the repository research program.*
+*Release note: This paper is a specification-first research contribution. The figure and references to later repository assets are relative links. The illustrative schema, algorithms, and numerical examples are not validated implementations. A systematic related-work review remains part of the repository research program.*

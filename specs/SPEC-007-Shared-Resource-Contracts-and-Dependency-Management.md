@@ -273,4 +273,3 @@ Next: [SPEC-008 — Delta-Aware Reuse and Controlled Evolution](SPEC-008-Delta-A
 **Core principle:** Share resources through qualified contracts, record dependencies through actual use, and evolve sharing scope only when evidence and authority justify the change.
 
 ---
-*Release note: v0.1.0 is a specification-first research proposal. Repository-relative links target planned assets and require release-time verification.*

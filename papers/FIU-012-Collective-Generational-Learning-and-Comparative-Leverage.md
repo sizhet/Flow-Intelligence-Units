@@ -257,4 +257,4 @@ The next paper, [FIU-013 — From Artisanal Discovery to Industrialized Method G
 - [Baselines and Related Work](../research/BASELINES-AND-RELATED-WORK.md)
 - [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md)
 
-*Release note: This paper is a specification-first research contribution. Later repository assets and the figure are planned relative links. The protocol, cost model, and experimental design are proposals; the numerical example is analytical rather than empirical. No claim of demonstrated superiority or literature novelty is made.*
+*Release note: This paper is a specification-first research contribution. Later repository assets and the figure are relative links. The protocol, cost model, and experimental design are proposals; the numerical example is analytical rather than empirical. No claim of demonstrated superiority or literature novelty is made.*

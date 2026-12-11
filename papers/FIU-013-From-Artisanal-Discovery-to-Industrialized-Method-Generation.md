@@ -271,4 +271,4 @@ The next paper, [FIU-014 — Intelligence Productivity and Generational Scaling]
 - [Comparative Efficiency Framework](../research/COMPARATIVE-EFFICIENCY-FRAMEWORK.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Release note: This paper is a specification-first research contribution. The production modes, lifecycle, metrics, and experimental design are proposed; numerical examples are analytical illustrations. Planned figures and later repository assets are referenced by relative paths. No empirical superiority, historical inevitability, or literature novelty is claimed.*
+*Release note: This paper is a specification-first research contribution. The production modes, lifecycle, metrics, and experimental design are proposed; numerical examples are analytical illustrations. Figures and later repository assets are referenced by relative paths. No empirical superiority, historical inevitability, or literature novelty is claimed.*

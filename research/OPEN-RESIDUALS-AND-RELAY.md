@@ -211,6 +211,6 @@ The research agenda itself may become a learning object: better methods for iden
 - [Relay Invitation](../RELAY-INVITATION.md) 
 - [Relay Directory](../relay/README.md) 
 
-All 28 residuals and 12 Relay candidates are proposed research-management entries for v0.1.0. No new experiment is reported here. The existing reference evidence retains its original scope. Planned figures and navigation links require release-time verification.
+All 28 residuals and 12 Relay candidates are proposed research-management entries for v0.1.0. No new experiment is reported here. The existing reference evidence retains its original scope. Figures and navigation links require release-time verification.
 
 > Preserve open questions as inheritable research assets. Let comparative evidence determine which mechanisms should be retained, refined, combined, branched or rejected.

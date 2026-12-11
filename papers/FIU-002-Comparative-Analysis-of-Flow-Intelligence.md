@@ -281,7 +281,7 @@ Use independent test cases, repeated trials where stochastic behavior matters, f
 | Shared resources improve total efficiency | H05 | Dependency-aware cost and quality measurements |
 | Agent traces can yield persistent FIU assets | H09 | Independent replay and transfer tests |
 
-No results in this paper establish these efficiency hypotheses. The examples and specifications are planned research artifacts for v0.1.0. Related work in workflow systems, process mining, behavior trees, hierarchical task networks, program synthesis, incremental computation and meta-learning must be considered before asserting novelty.
+No results in this paper establish these efficiency hypotheses. The examples and specifications are research artifacts for v0.1.0. Related work in workflow systems, process mining, behavior trees, hierarchical task networks, program synthesis, incremental computation and meta-learning must be considered before asserting novelty.
 
 ## 17. Collective learning and industrialization
 
