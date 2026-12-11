@@ -319,7 +319,7 @@ See [FIU-017](FIU-017-MTE-and-Growing-Intelligence-Production-Systems.md) and [R
 | Agent-to-FIU integration | Proposed engineering pathway |
 | IIA, IDA, and ASI implications | Future research directions |
 
-This introduction reports no completed benchmark, measured speedup, validated universal schema, or implemented industrial production system. Planned companion files and figures are referenced using their canonical repository paths and must be generated and checked before release.
+This introduction reports no completed benchmark, measured speedup, validated universal schema, or implemented industrial production system. Companion files and figures are referenced using their canonical repository paths and must be generated and checked before release.
 
 ## 17. Collective Learning invitation
 

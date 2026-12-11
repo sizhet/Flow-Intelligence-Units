@@ -316,4 +316,4 @@ The following companion research repositories provide conceptual context. They a
 - [Market Informetrics and Structural Intelligence](https://github.com/sizhet/Market-Informetrics-and-Structural-Intelligence)
 - RP-004 — Calling Path Intelligence and Granularity Relay; Trajectory Channel Intelligence (TCI): companion research topics to be linked through the release bibliography.
 
-*Release note: relative references to planned FIU files and Figure 2 are intentional and must be checked against the complete v0.1.0 repository before publication. External literature coverage and empirical validation remain open tasks.*
+*Release note: relative references to FIU files and Figure 2 are intentional and must be checked against the complete v0.1.0 repository before publication. External literature coverage and empirical validation remain open tasks.*

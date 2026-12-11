@@ -298,4 +298,4 @@ The next paper develops the Mother–Child relationship as an explicit generatio
 - Example: [EX-005](../examples/EX-005-Mother-FIU-and-Child-Method-Family.md)
 - Research: [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Repository links follow the planned v0.1.0 structure. Some referenced assets may not yet exist during incremental authoring.*
+*Repository links follow the v0.1.0 structure. Some referenced assets may not yet exist during incremental authoring.*

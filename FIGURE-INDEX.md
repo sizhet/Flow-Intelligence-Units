@@ -5,7 +5,7 @@
 
 ## 1. Purpose
 
-This index is the canonical placement and review guide for the twenty planned figures. It supplements [GLOSSARY](GLOSSARY.md), [CONTENTS](CONTENTS.md), and the governing papers and specifications. Figures communicate proposed structures and testable hypotheses; they are not independent evidence of system performance.
+This index is the canonical placement and review guide for the twenty figures. It supplements [GLOSSARY](GLOSSARY.md), [CONTENTS](CONTENTS.md), and the governing papers and specifications. Figures communicate proposed structures and testable hypotheses; they are not independent evidence of system performance.
 
 ## 2. Master index
 

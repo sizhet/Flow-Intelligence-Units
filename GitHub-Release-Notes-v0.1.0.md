@@ -69,7 +69,7 @@ Multi-substrate Technology Evolution (MTE) frames complementary specialization, 
 
 ## 4. Release asset inventory
 
-The planned v0.1.0 inventory comprises 101 files:
+The v0.1.0 inventory comprises 101 files:
 
 | Location | Files |
 |---|---:|

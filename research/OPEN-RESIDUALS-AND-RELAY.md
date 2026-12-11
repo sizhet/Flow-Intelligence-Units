@@ -206,10 +206,10 @@ The research agenda itself may become a learning object: better methods for iden
 - [Testable Hypotheses](TESTABLE-HYPOTHESES.md)
 - [Baselines and Related Work](BASELINES-AND-RELATED-WORK.md)
 - [Comparative Efficiency Framework](COMPARATIVE-EFFICIENCY-FRAMEWORK.md)
-- [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) (planned)
-- [Research Boundaries and Governance](RESEARCH-BOUNDARIES-AND-GOVERNANCE.md) (planned)
-- [Relay Invitation](../RELAY-INVITATION.md) (planned)
-- [Relay Directory](../relay/README.md) (planned)
+- [MVP Validation Roadmap](MVP-VALIDATION-ROADMAP.md) 
+- [Research Boundaries and Governance](RESEARCH-BOUNDARIES-AND-GOVERNANCE.md) 
+- [Relay Invitation](../RELAY-INVITATION.md) 
+- [Relay Directory](../relay/README.md) 
 
 All 28 residuals and 12 Relay candidates are proposed research-management entries for v0.1.0. No new experiment is reported here. The existing reference evidence retains its original scope. Planned figures and navigation links require release-time verification.
 

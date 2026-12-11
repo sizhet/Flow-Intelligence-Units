@@ -244,4 +244,4 @@ The kernel demonstrates accounting, factorial enumeration, and sensitivity under
 
 **Core principle:** Share qualified production capabilities, measure leverage against full lifecycle cost, and learn the organization of collective intelligence production only when comparative evidence supports improvement.
 
-**Release note:** v0.1.0 introduces the synthetic factorial laboratory and a proposed measured evaluation protocol. Relative links refer to the planned repository structure and require release-time verification.
+**Release note:** v0.1.0 introduces the synthetic factorial laboratory and a proposed measured evaluation protocol. Relative links refer to the repository structure and require release-time verification.

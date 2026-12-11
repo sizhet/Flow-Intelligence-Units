@@ -272,4 +272,4 @@ Contributors are invited to implement small bounded generation families, publish
 - Experiments: [EX-005](../examples/EX-005-Mother-FIU-and-Child-Method-Family.md), [EX-006](../examples/EX-006-Generational-Residual-and-Mother-Method-Repair.md), [EX-007](../examples/EX-007-Shared-Tool-and-Intermediate-Result-Reuse.md)
 - Research: [Claims and Evidence](../research/CLAIMS-AND-EVIDENCE.md), [Testable Hypotheses](../research/TESTABLE-HYPOTHESES.md), [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Release preparation note: relative references follow the planned v0.1.0 repository structure. Figures and companion documents may be pending during sequential generation. All numerical examples are illustrative unless explicitly accompanied by experimental evidence.*
+*Release preparation note: relative references follow the v0.1.0 repository structure. Figures and companion documents may be pending during sequential generation. All numerical examples are illustrative unless explicitly accompanied by experimental evidence.*

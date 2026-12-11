@@ -23,7 +23,7 @@ The archive is intended to support Collective Learning and research Relay. A fut
 | [KEY-INSIGHTS-AND-CONSENSUS.md](KEY-INSIGHTS-AND-CONSENSUS.md) | Consolidated research insights and working agreements, with their scope and evidence boundaries. |
 | [OPEN-RESEARCH-QUESTIONS.md](OPEN-RESEARCH-QUESTIONS.md) | Questions inherited from the discussion and their prospective research Relay connections. |
 
-The four companion documents are planned components of the v0.1.0 archive. Their inclusion in this index does not assert that they have already been generated or reviewed.
+The four companion documents are components of the v0.1.0 archive. Their inclusion in this index does not assert that they have already been generated or reviewed.
 
 ## 3. Relationship to the formal research corpus
 

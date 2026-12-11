@@ -249,4 +249,4 @@ Industrialized intelligence production requires governance to scale with generat
 - [EXT-007 — Intelligence Production Scaling and Potential ASI Pathways](EXT-007-Intelligence-Production-Scaling-and-Potential-ASI-Pathways.md)
 - [Research Boundaries and Governance](../research/RESEARCH-BOUNDARIES-AND-GOVERNANCE.md)
 
-**Release note:** This extension completes the planned eight-extension research series. It provides a proposed governance architecture and a local deterministic reference kernel, not a certified safety system or evidence of autonomous governance learning. Repository-wide links and figure alignment require release review.
+**Release note:** This extension completes the eight-extension research series. It provides a proposed governance architecture and a local deterministic reference kernel, not a certified safety system or evidence of autonomous governance learning. Repository-wide links and figure alignment require release review.

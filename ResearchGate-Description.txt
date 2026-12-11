@@ -16,7 +16,7 @@ The broader research direction is a transition from artisanal method discovery t
 
 The program also investigates whether large language models (LLMs) exhibit transferable implicit method-generation capabilities, and whether active, bidirectional LLM–FIU distillation can make selected capabilities explicit, reusable, and independently evaluable. Agent-to-FIU distillation explores how exploratory agent activities may contribute durable intelligence assets to an open collective learning ecosystem. These directions are situated within Multi-substrate Technology Evolution (MTE), emphasizing complementary specialization, transfer, and co-evolution across computational substrates.
 
-The planned v0.1.0 research package comprises 20 research papers, 12 engineering specifications, 12 reference examples, 8 extensions, research and validation documents, a curated discussion archive, and 20 conceptual figures. The proposed MVP roadmap prioritizes capability contracts, Mother–Child generation, shared resources, Delta-aware reuse, generational learning, and comparative LLM/agent experiments.
+The v0.1.0 research package comprises 20 research papers, 12 engineering specifications, 12 reference examples, 8 extensions, research and validation documents, a curated discussion archive, and 20 conceptual figures. The proposed MVP roadmap prioritizes capability contracts, Mother–Child generation, shared resources, Delta-aware reuse, generational learning, and comparative LLM/agent experiments.
 
 RESEARCH STATUS
 

@@ -243,7 +243,7 @@ A practical concern emerged during the collaboration: valuable discussion and di
 
 For this repository, the immediate decision was to preserve a curated discussion archive alongside formal research assets. The archive should retain the intellectual trajectory, alternatives and residuals without pretending to reconstruct unavailable original messages. Original material, if recovered and appropriate to publish, should be identified separately. This also creates a possible research dataset for studying method discovery, subject to provenance, consent and evaluation constraints.
 
-The repository was organized into twenty papers, twelve specifications, twelve examples, eight extensions, eight research documents, five discussion archive documents and twenty planned figures, together with release and navigation assets. This is the planned v0.1.0 organization, not a certification that every file or link has been reviewed.
+The repository was organized into twenty papers, twelve specifications, twelve examples, eight extensions, eight research documents, five discussion archive documents and twenty figures, together with release and navigation assets. This is the v0.1.0 organization, not a certification that every file or link has been reviewed.
 
 ## 16. Retrospective synthesis: what changed during the inquiry?
 
@@ -268,9 +268,9 @@ A negative result is a legitimate Relay contribution. The research program shoul
 ## 18. Reading and provenance references
 
 - [Archive guide](README.md)
-- [Concept evolution](CONCEPT-EVOLUTION.md) — planned companion.
-- [Key insights and consensus](KEY-INSIGHTS-AND-CONSENSUS.md) — planned companion.
-- [Open research questions](OPEN-RESEARCH-QUESTIONS.md) — planned companion.
+- [Concept evolution](CONCEPT-EVOLUTION.md) 
+- [Key insights and consensus](KEY-INSIGHTS-AND-CONSENSUS.md) 
+- [Open research questions](OPEN-RESEARCH-QUESTIONS.md) 
 - [Claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Structural claims registry](../research/STRUCTURAL-CLAIMS-REGISTRY.md)
 - [Testable hypotheses](../research/TESTABLE-HYPOTHESES.md)
@@ -280,4 +280,4 @@ A negative result is a legitimate Relay contribution. The research program shoul
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Research boundaries and governance](../research/RESEARCH-BOUNDARIES-AND-GOVERNANCE.md)
 
-The references use the planned repository layout. The complete original conversation and original discussion images were not available for authentication during this reconstruction. The document contains no fabricated direct quotations or newly reported empirical experiments. Working agreements are not independent validation, and editorial synthesis must remain distinguishable from original source material.
+The references use the repository layout. The complete original conversation and original discussion images were not available for authentication during this reconstruction. The document contains no fabricated direct quotations or newly reported empirical experiments. Working agreements are not independent validation, and editorial synthesis must remain distinguishable from original source material.

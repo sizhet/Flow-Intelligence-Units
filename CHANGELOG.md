@@ -11,7 +11,7 @@ This changelog records material changes to the research program, its specificati
 - Verify relative links, filenames, citation metadata, licensing, and release-package integrity.
 - Record the actual publication date and persistent identifier when assigned.
 
-## [0.1.0] — Initial research baseline (planned release)
+## [0.1.0] — Initial research baseline
 
 **Status:** Specification-first research release under preparation.  
 **Research baseline:** December 2026.  
@@ -99,13 +99,13 @@ These are research specifications, not a certified interoperability standard or 
 
 - Five discussion-archive documents preserve curated research discussion, concept evolution, key insights, and open questions. Reconstructed material is not represented as a verbatim transcript.
 - Root navigation includes README, START-HERE, CONTENTS, GLOSSARY, FIGURE-INDEX, FUTURE-DIRECTIONS, and RELAY-INVITATION.
-- Twenty planned figures support the research architecture; their initial drafts require semantic qualification before release.
+- Twenty figures support the research architecture; their initial drafts require semantic qualification before release.
 - Implementation and relay entry points support a lightweight Python/SQLite MVP and independently scoped research contributions.
-- Citation, Zenodo metadata, license, release notes, and ResearchGate materials complete the planned publication package, subject to final verification.
+- Citation, Zenodo metadata, license, release notes, and ResearchGate materials complete the publication package, subject to final verification.
 
 ### Initial asset inventory
 
-| Asset group | Planned count |
+| Asset group | Count |
 |---|---:|
 | Root documents and release assets | 14 |
 | Papers | 20 |
@@ -177,7 +177,7 @@ This illustrative template is a proposed maintenance convention, not an implemen
 
 - [README](README.md) — research vision.
 - [START-HERE](START-HERE.md) — reader-oriented navigation.
-- [CONTENTS](CONTENTS.md) — complete planned asset index.
+- [CONTENTS](CONTENTS.md) — complete asset index.
 - [GLOSSARY](GLOSSARY.md) — canonical terminology.
 - [FIGURE-INDEX](FIGURE-INDEX.md) — figure review and placement.
 - [FUTURE-DIRECTIONS](FUTURE-DIRECTIONS.md) — strategic research directions.

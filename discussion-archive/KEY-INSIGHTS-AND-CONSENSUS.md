@@ -234,7 +234,7 @@ The research object expanded from flow representation to callable capability, fr
 - [Archive guide](README.md)
 - [Research discussion](2026-12-10-RESEARCH-DISCUSSION.md)
 - [Concept evolution](CONCEPT-EVOLUTION.md)
-- [Open research questions](OPEN-RESEARCH-QUESTIONS.md) (planned companion at this drafting stage)
+- [Open research questions](OPEN-RESEARCH-QUESTIONS.md) 
 - [MVP validation roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 - [Research boundaries and governance](../research/RESEARCH-BOUNDARIES-AND-GOVERNANCE.md)
 

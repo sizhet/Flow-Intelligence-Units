@@ -2,13 +2,13 @@
 
 *From Comparative Flow Structures to Industrialized, Integrated, and Growing Intelligence Production*
 
-**Release target:** v0.1.0  |  **Status:** Specification-first research program; planned release inventory.
+**Release target:** v0.1.0  |  **Status:** Specification-first research program; release inventory.
 
 This index describes the intended repository layout, not a certification that every asset is present or qualified. Read [README](README.md) for the research vision and [START-HERE](START-HERE.md) for reader-specific routes. Relative links refer to the final repository layout.
 
 ## 1. Repository inventory
 
-| Location | Planned files | Role |
+| Location | Files | Role |
 |---|---:|---|
 | `root` | 14 | Root documents |
 | `papers/` | 20 | Research papers |
@@ -20,7 +20,7 @@ This index describes the intended repository layout, not a certification that ev
 | `figures/` | 20 | Figures |
 | `implementation/` | 1 | Implementation |
 | `relay/` | 1 | Relay |
-| **Total** | **101** | **Planned release assets** |
+| **Total** | **101** | **Release assets** |
 
 Nine subdirectories organize the research. The root is not counted as a subdirectory.
 

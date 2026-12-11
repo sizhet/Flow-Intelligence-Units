@@ -323,4 +323,4 @@ The Collective Learning invitation is therefore to contribute not only individua
 - [SPEC-009 — Qualification, Evidence and Residual Interfaces](../specs/SPEC-009-Qualification-Evidence-and-Residual-Interfaces.md)
 - [SPEC-011 — Agent Adapters and FIU Interoperability](../specs/SPEC-011-Agent-Adapters-and-FIU-Interoperability.md)
 
-*Release note: Cross-references follow the planned v0.1.0 repository structure. Companion specifications, figures and research registries may remain pending during staged document generation.*
+*Release note: Cross-references follow the v0.1.0 repository structure. Companion specifications, figures and research registries may remain pending during staged document generation.*

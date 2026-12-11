@@ -312,4 +312,4 @@ This paper completes Track I, Structural Unification. The next track investigate
 - [EXT-001 — Intelligence Unit Scaling and Composition Laws](../extensions/EXT-001-Intelligence-Unit-Scaling-and-Composition-Laws.md)
 - [MVP Validation Roadmap](../research/MVP-VALIDATION-ROADMAP.md)
 
-*Release note: Cross-references follow the planned v0.1.0 repository structure. Companion specifications, figures and research registries may remain pending during staged generation.*
+*Release note: Cross-references follow the v0.1.0 repository structure. Companion specifications, figures and research registries may remain pending during staged generation.*
