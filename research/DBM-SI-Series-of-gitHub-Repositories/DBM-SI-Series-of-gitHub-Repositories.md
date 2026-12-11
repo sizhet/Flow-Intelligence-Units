@@ -397,4 +397,6 @@
     From Bottom-Up Structural Composition and Growing Control Intelligence to Endogenous Method Learning Proliferation. \
     Repository: https://github.com/sizhet/Market-Curve-Normalization-and-Method-Learning-Proliferation 
     
- 
+109. Flow Intelligence Units (FIU) - \
+    From Comparative Flow Structures to Industrialized, Integrated, and Growing Intelligence Production. \
+    Repository: https://github.com/sizhet/Flow-Intelligence-Units  
