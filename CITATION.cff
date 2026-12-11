@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use, extend, critique, or independently evaluate this research, please cite the version of this repository that you used."
+title: "Flow Intelligence Units (FIU): From Comparative Flow Structures to Industrialized, Integrated, and Growing Intelligence Production"
+type: software
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: 0.1.0
+repository-code: "https://github.com/sizhet/Flow-Intelligence-Units"
+abstract: >-
+  Flow Intelligence Units (FIU) is a specification-first research program
+  investigating demand-driven unification of flow intelligence, recursive
+  intelligence composition, dual-level method intelligence, mother-child
+  generation, differential and generational lineages, and residual-driven
+  method learning. It proposes three complementary organizational planes
+  (composition, generational, and resource), shared resource contracts,
+  delta-aware reuse, and four collective learning leverage mechanisms
+  (generation, learning, resource, and composition). The program explores
+  the evolution of intelligence production through industrialized method
+  generation, integrated intelligence architecture, intelligence design
+  automation, multi-substrate technology evolution, and the potential
+  distillation of implicit method-generation capabilities from large
+  language models and agent ecosystems. Version 0.1.0 provides proposed
+  architectures, engineering specifications, reference experiments,
+  research extensions, and a comparative validation roadmap. The reference
+  experiments are bounded demonstrations rather than evidence of general
+  system superiority. Large-scale comparative advantages, live-model
+  distillation, and growing intelligence production remain research
+  hypotheses requiring independent qualification.
+keywords:
+  - Structural Intelligence
+  - Intelligence Units
+  - Flow Intelligence Units
+  - Method Learning
+  - Generational Intelligence
+  - Mother-Child FIU
+  - Generational Residual Localization
+  - Collective Learning
+  - Shared Resource Plane
+  - Delta-Aware Reuse
+  - Intelligence Productivity
+  - Industrialized Intelligence Production
+  - Integrated Intelligence Architecture
+  - Intelligence Design Automation
+  - Multi-substrate Technology Evolution
+  - Large Language Models
+  - Agent-to-FIU Distillation
+  - Growing Intelligence Production Systems
+# Add date-released and doi after the actual release and DOI assignment.
+# Add license only after confirming the repository's LICENSE file.

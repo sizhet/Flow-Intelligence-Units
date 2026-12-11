@@ -1,0 +1,39 @@
+Flow Intelligence Units (FIU)
+From Comparative Flow Structures to Industrialized, Integrated, and Growing Intelligence Production
+
+Version: 0.1.0 — Initial Research Release
+Author: Sizhe Tan
+
+RESEARCH DESCRIPTION
+
+Flow Intelligence Units (FIU) is a specification-first research program investigating the evolution of the mode of intelligence production. It begins with a comparative analysis of four flow structures: calling paths, method learning and generative methods, market informetrics method generation, and trajectory channel intelligence. Their common organizational requirements motivate Intelligence Units (IUs) and Flow Intelligence Units (FIUs), while preserving domain-specific semantics, including continuous and hybrid flows.
+
+The proposed architecture distinguishes step/transition intelligence, per-node intelligence, and whole-flow intelligence. It supports recursive composition, multi-granularity organization, and the separation of method generation from method application. Mother–Child FIU relations introduce a generational perspective: a method generator can itself become a reusable, evaluable, and learnable intelligence asset. Differential and generational lineages, together with residual localization and controlled Delta experiments, provide candidate mechanisms for identifying whether learning should target an individual method, its generator, a shared resource, or the learning process itself.
+
+FIU organizes intelligence through three complementary planes: Composition, Generational, and Resource. Four proposed collective learning leverage mechanisms — Generation, Learning, Resource, and Composition — motivate comparative studies of shared production capabilities, intermediate-result reuse, and controlled method proliferation. Intelligence productivity is evaluated in terms of qualified utility relative to total lifecycle cost, rather than generation volume alone.
+
+The broader research direction is a transition from artisanal method discovery toward industrialized, integrated, and growing intelligence production. Integrated Intelligence Architecture (IIA) and Intelligence Design Automation (IDA) are proposed as exploratory engineering directions inspired by integrated-circuit design and electronic design automation, without assuming equivalence between intelligence systems and physical circuits.
+
+The program also investigates whether large language models (LLMs) exhibit transferable implicit method-generation capabilities, and whether active, bidirectional LLM–FIU distillation can make selected capabilities explicit, reusable, and independently evaluable. Agent-to-FIU distillation explores how exploratory agent activities may contribute durable intelligence assets to an open collective learning ecosystem. These directions are situated within Multi-substrate Technology Evolution (MTE), emphasizing complementary specialization, transfer, and co-evolution across computational substrates.
+
+The planned v0.1.0 research package comprises 20 research papers, 12 engineering specifications, 12 reference examples, 8 extensions, research and validation documents, a curated discussion archive, and 20 conceptual figures. The proposed MVP roadmap prioritizes capability contracts, Mother–Child generation, shared resources, Delta-aware reuse, generational learning, and comparative LLM/agent experiments.
+
+RESEARCH STATUS
+
+FIU v0.1.0 is an initial research architecture and experimental roadmap, not a validated production platform. Reference examples and synthetic experiments illustrate bounded mechanisms; they do not establish general comparative superiority, real-world productivity gains, or the internal organization of LLMs. Industrialized intelligence production, architecture learning, and potential pathways toward advanced intelligence remain research hypotheses requiring independent evaluation. Qualification, authorization, governance, and lifecycle costs must be considered alongside production scaling.
+
+COLLECTIVE LEARNING INVITATION
+
+From sharing methods to sharing the intelligence that generates methods, FIU invites researchers to inherit useful distinctions, challenge proposed advantages, contribute counterexamples, implement bounded experiments, and qualify reusable capabilities. Negative and inconclusive findings are welcome. Contributions may be organized as independent Relay Pieces or separately published research repositories.
+
+A method is a product. A generation capability is a means of production. A qualified generation capability can itself become a product and a learning object.
+
+KEYWORDS
+
+Structural Intelligence; Intelligence Units; Flow Intelligence Units; Method Learning; Generational Intelligence; Mother-Child FIU; Generational Residual Localization; Collective Learning; Shared Resource Plane; Delta-Aware Reuse; Intelligence Productivity; Industrialized Intelligence Production; Integrated Intelligence Architecture; Intelligence Design Automation; Multi-substrate Technology Evolution; Large Language Models; Agent-to-FIU Distillation; Growing Intelligence Production Systems.
+
+REPOSITORY
+
+https://github.com/sizhet/Flow-Intelligence-Units
+
+DOI: To be assigned upon publication.
