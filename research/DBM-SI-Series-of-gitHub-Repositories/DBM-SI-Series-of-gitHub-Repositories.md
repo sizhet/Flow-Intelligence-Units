@@ -400,3 +400,9 @@
 109. Flow Intelligence Units (FIU) - \
     From Comparative Flow Structures to Industrialized, Integrated, and Growing Intelligence Production. \
     Repository: https://github.com/sizhet/Flow-Intelligence-Units  
+    
+110. Node CCC Intelligence Inheritance (NCII) - \
+    From Weak-Evidence Reasoning and Everyday Intelligence Inheritance to Growing Intelligence Cantilevers and Autonomous Method Learning. \
+    Repository: https://github.com/sizhet/Node-CCC-Intelligence-Inheritance
+    
+    
