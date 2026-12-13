@@ -7,7 +7,7 @@ authors:
     given-names: Sizhe
 version: 0.1.0
 license: Apache-2.0
-date-released: '2026-12-11'
+date-released: '2026-12-12'
 repository-code: "https://github.com/sizhet/Flow-Intelligence-Units"
 abstract: >-
   Flow Intelligence Units (FIU) is a specification-first research program
