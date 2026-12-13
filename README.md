@@ -321,3 +321,4 @@ See:\
 From learning methods to learning method generators; from sharing methods to sharing production capabilities; from assembling intelligence systems to learning how to design them.
 
 FIU invites research into these transitions through concrete contracts, bounded experiments, comparative evaluation and open collective learning. The objective is not uncontrolled proliferation of intelligence artifacts, but the qualified, economical and governed growth of useful intelligence production capabilities.
+
