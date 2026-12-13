@@ -405,4 +405,8 @@
     From Weak-Evidence Reasoning and Everyday Intelligence Inheritance to Growing Intelligence Cantilevers and Autonomous Method Learning. \
     Repository: https://github.com/sizhet/Node-CCC-Intelligence-Inheritance
     
+111. Evolutionary Freedom of Intelligence (EFI) - \
+    From Structural Coverage and Intelligence Proliferation to Open-Ended Method Evolution. \
+    Repository: https://github.com/sizhet/Evolutionary-Freedom-of-Intelligence     
+    
     
