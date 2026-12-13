@@ -36,4 +36,4 @@ REPOSITORY
 
 https://github.com/sizhet/Flow-Intelligence-Units
 
-DOI: To be assigned upon publication.
+DOI: 10.5281/zenodo.25145456
