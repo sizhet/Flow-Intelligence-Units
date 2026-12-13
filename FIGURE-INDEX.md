@@ -318,8 +318,6 @@ This example is a proposed review contract, not a completed review. A changed im
 
 First correct known P0 semantic and evidence defects. Then inspect the remaining figures against their primary texts, including the distinction between generation and derivation, qualification and authorization, and functional capability versus internal model mechanism. Finally normalize image size and verify the assembled repository links.
 
-The initial image generation round is not a release approval. No figure is marked qualified by this index. The final assembled repository, not the flat drafting directory, is the target of the link and image integrity review.
-
 ## 8. Navigation
 
 [README](README.md) · [START-HERE](START-HERE.md) · [CONTENTS](CONTENTS.md) · [GLOSSARY](GLOSSARY.md) · [Claims and Evidence](research/CLAIMS-AND-EVIDENCE.md) · [MVP Roadmap](research/MVP-VALIDATION-ROADMAP.md)

@@ -15,7 +15,8 @@ This changelog records material changes to the research program, its specificati
 
 **Status:** Specification-first research release under preparation.  
 **Research baseline:** December 2026.  
-**Publication date and DOI:** Pending release and registration.
+**Publication date:** 2026-12-12
+**DOI:** Add the DOI after Zenodo registration.
 
 ### Added — Structural unification
 
