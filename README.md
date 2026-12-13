@@ -307,6 +307,8 @@ See the related-work document for broader conventional research baselines. The l
 
 Consult [CITATION.cff](CITATION.cff) for citation metadata, [CHANGELOG](CHANGELOG.md) for version history, [Release Notes](GitHub-Release-Notes-v0.1.0.md) for release scope, and [LICENSE](LICENSE) for applicable terms. DOI metadata should be taken from the actual archived release; no unassigned DOI is asserted here.
 
+DOI: 10.5281/zenodo.25145456
+
 ---
 
 ## 20. DBM-SI Series Navigation
